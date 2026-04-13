@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Leon | 全栈程序员</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <style>
+    :root {
+      --ink: #101010;
+      --paper: #fffbef;
+      --purple: #c7b5ff;
+      --mint: #a8ffe2;
+      --tomato: #ff856e;
+      --sky: #8dd9ff;
+      --lime: #dfff75;
+    }
+
+    body {
+      font-family: "IBM Plex Sans", sans-serif;
+      background:
+        linear-gradient(125deg, rgba(199, 181, 255, 0.45) 0%, transparent 36%),
+        linear-gradient(330deg, rgba(141, 217, 255, 0.4) 0%, transparent 34%),
+        var(--paper);
+      color: var(--ink);
+    }
+
+    .display {
+      font-family: "Archivo Black", sans-serif;
+    }
+
+    .neo {
+      border: 4px solid var(--ink);
+      border-radius: 14px;
+      box-shadow: 8px 8px 0 var(--ink);
+      transition: all 0.18s ease;
+    }
+
+    .neo:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 10px 10px 0 var(--ink);
+    }
+  </style>
+</head>
+<body class="min-h-screen">
+  <header class="max-w-6xl mx-auto px-6 pt-8 pb-6">
+    <nav class="neo bg-white px-5 py-4 flex items-center justify-between">
+      <a href="./index.html" class="display text-2xl">LEON.DEV</a>
+      <div class="flex gap-3 text-sm md:text-base font-semibold">
+        <a href="./index.html" class="neo bg-[var(--sky)] px-3 py-1">首页</a>
+        <a href="./about.html" class="neo bg-[var(--lime)] px-3 py-1">关于我</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-6 pb-12 grid lg:grid-cols-3 gap-6">
+    <section class="lg:col-span-2 neo bg-[var(--purple)] p-8">
+      <p class="font-bold uppercase mb-2">About me</p>
+      <h1 class="display text-4xl md:text-5xl mb-5">Leon / 全栈程序员</h1>
+      <p class="text-lg leading-relaxed mb-4">
+        我是一名热爱产品和工程结合的全栈开发者，关注“用户价值 + 技术可持续性”。
+        我喜欢在不确定需求中梳理业务本质，用工程化手段做出稳定且可快速迭代的系统。
+      </p>
+      <p class="text-lg leading-relaxed">
+        日常工作覆盖前端架构、后端服务、数据库设计与自动化部署，也会参与产品策略、数据分析和增长实验。
+      </p>
+    </section>
+
+    <aside class="neo bg-white p-6">
+      <h2 class="display text-2xl mb-4">快速信息</h2>
+      <ul class="space-y-3 font-semibold">
+        <li><i class="fa-solid fa-location-dot w-6"></i>中国 · Remote Friendly</li>
+        <li><i class="fa-solid fa-briefcase w-6"></i>5+ 年全栈经验</li>
+        <li><i class="fa-solid fa-language w-6"></i>中文 / English</li>
+        <li><i class="fa-solid fa-mug-hot w-6"></i>热衷重构与性能优化</li>
+      </ul>
+    </aside>
+
+    <section class="neo bg-[var(--mint)] p-7">
+      <h2 class="display text-3xl mb-5">技术栈</h2>
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div class="neo bg-white p-4">
+          <h3 class="font-bold mb-2"><i class="fa-solid fa-laptop-code mr-2"></i>Frontend</h3>
+          <p>TypeScript, React, Vue, Next.js, TailwindCSS</p>
+        </div>
+        <div class="neo bg-white p-4">
+          <h3 class="font-bold mb-2"><i class="fa-solid fa-database mr-2"></i>Backend</h3>
+          <p>Node.js, Java, Python, MySQL, PostgreSQL, Redis</p>
+        </div>
+        <div class="neo bg-white p-4">
+          <h3 class="font-bold mb-2"><i class="fa-solid fa-cloud mr-2"></i>DevOps</h3>
+          <p>Docker, CI/CD, Linux, Nginx, 云服务部署</p>
+        </div>
+        <div class="neo bg-white p-4">
+          <h3 class="font-bold mb-2"><i class="fa-solid fa-brain mr-2"></i>AI & Data</h3>
+          <p>LLM 应用集成、数据可视化、A/B 测试分析</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lg:col-span-2 neo bg-[var(--tomato)] p-7">
+      <h2 class="display text-3xl mb-5">工作方式</h2>
+      <div class="grid md:grid-cols-3 gap-4">
+        <article class="neo bg-white p-4">
+          <h3 class="font-bold mb-2">01 理解业务</h3>
+          <p>用目标和数据定义问题，避免“为技术而技术”。</p>
+        </article>
+        <article class="neo bg-white p-4">
+          <h3 class="font-bold mb-2">02 快速验证</h3>
+          <p>通过 MVP 和实验缩短反馈周期，持续迭代。</p>
+        </article>
+        <article class="neo bg-white p-4">
+          <h3 class="font-bold mb-2">03 稳定交付</h3>
+          <p>以工程规范、测试和监控保障长期可维护性。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
