@@ -1,121 +1,156 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Leon | 全栈程序员</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
-  <style>
-    :root {
-      --ink: #111111;
-      --paper: #fffdf5;
-      --yellow: #ffe54d;
-      --cyan: #8df5ff;
-      --pink: #ff88d8;
-      --green: #8cff8c;
-      --orange: #ffb359;
-    }
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Leon | 全栈程序员</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <style>
+      :root {
+        --ink: #111111;
+        --paper: #fffdf5;
+        --yellow: #ffe54d;
+        --cyan: #8df5ff;
+        --pink: #ff88d8;
+        --green: #8cff8c;
+        --orange: #ffb359;
+      }
 
-    body {
-      font-family: "IBM Plex Sans", sans-serif;
-      background:
-        radial-gradient(circle at 20% 10%, rgba(255, 136, 216, 0.35), transparent 22%),
-        radial-gradient(circle at 80% 0%, rgba(141, 245, 255, 0.45), transparent 20%),
-        var(--paper);
-      color: var(--ink);
-    }
+      body {
+        font-family: "IBM Plex Sans", sans-serif;
+        background:
+          radial-gradient(
+            circle at 20% 10%,
+            rgba(255, 136, 216, 0.35),
+            transparent 22%
+          ),
+          radial-gradient(
+            circle at 80% 0%,
+            rgba(141, 245, 255, 0.45),
+            transparent 20%
+          ),
+          var(--paper);
+        color: var(--ink);
+      }
 
-    .neo {
-      border: 4px solid var(--ink);
-      box-shadow: 8px 8px 0 var(--ink);
-      border-radius: 14px;
-      transition: all 0.18s ease;
-    }
+      .neo {
+        border: 4px solid var(--ink);
+        box-shadow: 8px 8px 0 var(--ink);
+        border-radius: 14px;
+        transition: all 0.18s ease;
+      }
 
-    .neo:hover {
-      transform: translate(-2px, -2px);
-      box-shadow: 10px 10px 0 var(--ink);
-    }
+      .neo:hover {
+        transform: translate(-2px, -2px);
+        box-shadow: 10px 10px 0 var(--ink);
+      }
 
-    .display {
-      font-family: "Archivo Black", sans-serif;
-    }
-  </style>
-</head>
-<body class="min-h-screen">
-  <header class="max-w-6xl mx-auto px-6 pt-8 pb-6">
-    <nav class="neo bg-white px-5 py-4 flex items-center justify-between">
-      <a href="./index.html" class="display text-2xl tracking-wide">LEON.DEV</a>
-      <div class="flex items-center gap-3 text-sm md:text-base font-semibold">
-        <a href="./index.html" class="neo bg-[var(--yellow)] px-3 py-1">首页</a>
-        <a href="./about.html" class="neo bg-[var(--cyan)] px-3 py-1">关于我</a>
-      </div>
-    </nav>
-  </header>
-
-  <main class="max-w-6xl mx-auto px-6 pb-12">
-    <section class="neo bg-[var(--yellow)] p-8 md:p-12 mb-8">
-      <p class="font-bold uppercase text-sm mb-3">Full-stack engineer / problem solver</p>
-      <h1 class="display text-4xl md:text-6xl leading-tight mb-5">你好，我是 Leon</h1>
-      <p class="text-lg md:text-xl max-w-3xl mb-8">
-        我专注于构建从前端交互到后端架构的一体化产品，热爱把复杂业务转化为清晰、稳定、可扩展的系统。
-      </p>
-      <div class="flex flex-wrap gap-4">
-        <a href="./about.html" class="neo bg-white px-5 py-3 font-bold">
-          <i class="fa-solid fa-user-astronaut mr-2"></i>深入了解我
-        </a>
-        <a href="#contact" class="neo bg-[var(--pink)] px-5 py-3 font-bold">
-          <i class="fa-solid fa-paper-plane mr-2"></i>联系合作
-        </a>
-      </div>
-    </section>
-
-    <section class="grid md:grid-cols-3 gap-6 mb-8">
-      <article class="neo bg-[var(--cyan)] p-6">
-        <i class="fa-solid fa-code text-2xl mb-3"></i>
-        <h2 class="display text-2xl mb-2">前端体验</h2>
-        <p>擅长 React、Vue、TailwindCSS，打造高性能且有设计感的产品界面。</p>
-      </article>
-      <article class="neo bg-[var(--green)] p-6">
-        <i class="fa-solid fa-server text-2xl mb-3"></i>
-        <h2 class="display text-2xl mb-2">后端工程</h2>
-        <p>使用 Node.js、Java、Python 设计 API、服务拆分和高可用部署流程。</p>
-      </article>
-      <article class="neo bg-[var(--orange)] p-6">
-        <i class="fa-solid fa-rocket text-2xl mb-3"></i>
-        <h2 class="display text-2xl mb-2">交付能力</h2>
-        <p>从需求分析、技术选型到上线运营，推动产品快速迭代并稳健落地。</p>
-      </article>
-    </section>
-
-    <section class="neo bg-white p-8 mb-8">
-      <h2 class="display text-3xl mb-5">精选项目</h2>
-      <div class="grid md:grid-cols-2 gap-5">
-        <div class="neo bg-[var(--paper)] p-5">
-          <h3 class="font-bold text-xl mb-2">智能内容运营平台</h3>
-          <p class="mb-3">实现多账号内容编排、数据看板和自动化发布，效率提升 60%。</p>
-          <span class="text-sm font-semibold">Tech: React + Node.js + PostgreSQL</span>
+      .display {
+        font-family: "Archivo Black", sans-serif;
+      }
+    </style>
+  </head>
+  <body class="min-h-screen">
+    <header class="max-w-6xl mx-auto px-6 pt-8 pb-6">
+      <nav class="neo bg-white px-5 py-4 flex items-center justify-between">
+        <a href="./index.html" class="display text-2xl tracking-wide"
+          >LEON.DEV</a
+        >
+        <div class="flex items-center gap-3 text-sm md:text-base font-semibold">
+          <a href="./index.html" class="neo bg-[var(--yellow)] px-3 py-1"
+            >首页</a
+          >
+          <a href="./about.html" class="neo bg-[var(--cyan)] px-3 py-1"
+            >关于我</a
+          >
         </div>
-        <div class="neo bg-[var(--paper)] p-5">
-          <h3 class="font-bold text-xl mb-2">电商实时推荐系统</h3>
-          <p class="mb-3">构建特征服务和推荐 API，降低响应耗时并提升转化率。</p>
-          <span class="text-sm font-semibold">Tech: Java + Redis + Kafka</span>
-        </div>
-      </div>
-    </section>
+      </nav>
+    </header>
 
-    <section id="contact" class="neo bg-[var(--pink)] p-8">
-      <h2 class="display text-3xl mb-4">联系 Leon</h2>
-      <div class="grid md:grid-cols-3 gap-4 font-semibold">
-        <p><i class="fa-regular fa-envelope mr-2"></i>leon.dev@example.com</p>
-        <p><i class="fa-brands fa-github mr-2"></i>github.com/leon-dev</p>
-        <p><i class="fa-brands fa-linkedin mr-2"></i>linkedin.com/in/leon-fullstack</p>
-      </div>
-    </section>
-  </main>
-</body>
+    <main class="max-w-6xl mx-auto px-6 pb-12">
+      <section class="neo bg-[var(--yellow)] p-8 md:p-12 mb-8">
+        <p class="font-bold uppercase text-sm mb-3">
+          Full-stack engineer / problem solver
+        </p>
+        <h1 class="display text-4xl md:text-6xl leading-tight mb-5">
+          你好，我是 Leon
+        </h1>
+        <p class="text-lg md:text-xl max-w-3xl mb-8">
+          我专注于构建从前端交互到后端架构的一体化产品，热爱把复杂业务转化为清晰、稳定、可扩展的系统。
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="./about.html" class="neo bg-white px-5 py-3 font-bold">
+            <i class="fa-solid fa-user-astronaut mr-2"></i>深入了解我
+          </a>
+          <a href="#contact" class="neo bg-[var(--pink)] px-5 py-3 font-bold">
+            <i class="fa-solid fa-paper-plane mr-2"></i>联系合作
+          </a>
+        </div>
+      </section>
+
+      <section class="grid md:grid-cols-3 gap-6 mb-8">
+        <article class="neo bg-[var(--cyan)] p-6">
+          <i class="fa-solid fa-code text-2xl mb-3"></i>
+          <h2 class="display text-2xl mb-2">前端体验</h2>
+          <p>擅长 React、Vue、TailwindCSS，打造高性能且有设计感的产品界面。</p>
+        </article>
+        <article class="neo bg-[var(--green)] p-6">
+          <i class="fa-solid fa-server text-2xl mb-3"></i>
+          <h2 class="display text-2xl mb-2">后端工程</h2>
+          <p>使用 Node.js、Java、Python 设计 API、服务拆分和高可用部署流程。</p>
+        </article>
+        <article class="neo bg-[var(--orange)] p-6">
+          <i class="fa-solid fa-rocket text-2xl mb-3"></i>
+          <h2 class="display text-2xl mb-2">交付能力</h2>
+          <p>从需求分析、技术选型到上线运营，推动产品快速迭代并稳健落地。</p>
+        </article>
+      </section>
+
+      <section class="neo bg-white p-8 mb-8">
+        <h2 class="display text-3xl mb-5">精选项目</h2>
+        <div class="grid md:grid-cols-2 gap-5">
+          <div class="neo bg-[var(--paper)] p-5">
+            <h3 class="font-bold text-xl mb-2">智能内容运营平台</h3>
+            <p class="mb-3">
+              实现多账号内容编排、数据看板和自动化发布，效率提升 60%。
+            </p>
+            <span class="text-sm font-semibold"
+              >Tech: React + Node.js + PostgreSQL</span
+            >
+          </div>
+          <div class="neo bg-[var(--paper)] p-5">
+            <h3 class="font-bold text-xl mb-2">电商实时推荐系统</h3>
+            <p class="mb-3">
+              构建特征服务和推荐 API，降低响应耗时并提升转化率。
+            </p>
+            <span class="text-sm font-semibold"
+              >Tech: Java + Redis + Kafka</span
+            >
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="neo bg-[var(--pink)] p-8">
+        <h2 class="display text-3xl mb-4">联系 Leon</h2>
+        <div class="grid md:grid-cols-3 gap-4 font-semibold">
+          <p><i class="fa-regular fa-envelope mr-2"></i>leon.dev@example.com</p>
+          <p><i class="fa-brands fa-github mr-2"></i>github.com/leon-dev</p>
+          <p>
+            <i class="fa-brands fa-linkedin mr-2"></i
+            >linkedin.com/in/leon-fullstack
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
 </html>
